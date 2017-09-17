@@ -9,6 +9,7 @@ Using Ninite2 is simple but not very obvious to one unfamiliar with powershell. 
 **Step 1:** Download the Ninite2.ps1 file from https://github.com/NoahIles/Ninite2.  
 **Step 2:** Right click Ninite2.ps1 and open it with a text editor.  
 **Step 3:** Copy the contents of the file.  
-**Step 4:** Run Powershell as an administrator. To do this you must right click the shortcut and press run as administrator.  
+**Step 4:** Run Powershell as an administrator. To do this you must right click the shortcut and press run as administrator.
+**Step 5:** Run "Set-Executionpolicy Bypass" (this allows us to auto install chocolatey)
 **Step 5:** Paste the contents of the file and press enter.   
 
